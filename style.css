@@ -1,0 +1,189 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #292522;
+  background: #fffaf4;
+}
+
+.navbar {
+  background: #302019;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #ffca79;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #ffca79;
+}
+
+.hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding: 55px 8%;
+  background: linear-gradient(
+    90deg,
+    rgba(35, 20, 12, .92),
+    rgba(35, 20, 12, .35)
+  ), url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400")
+  center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.tagline {
+  color: #d77b32;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 7vw, 65px);
+  margin: 12px 0;
+}
+
+.hero p {
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  background: #d77b32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 13px 22px;
+  margin-top: 15px;
+  text-decoration: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #a95018;
+}
+
+.section {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.section h2,
+.about h2 {
+  font-size: 32px;
+  margin-top: 10px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(210px, 1fr)
+  );
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.food-card {
+  background: white;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 4px 18px rgba(0,0,0,.08);
+}
+
+.food-image {
+  font-size: 65px;
+  background: #fff0dc;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.food-card h3 {
+  margin-bottom: 8px;
+}
+
+.food-card p {
+  color: #777;
+  line-height: 1.5;
+}
+
+.food-card strong {
+  color: #c46625;
+  font-size: 19px;
+}
+
+.about {
+  background: #f5e5d3;
+  text-align: center;
+  padding: 65px 12%;
+}
+
+.about p:last-child {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.contact p {
+  line-height: 1.8;
+}
+
+#message {
+  color: #b45b22;
+  font-weight: bold;
+}
+
+footer {
+  background: #302019;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    min-height: 350px;
+  }
+}
